@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,sans-serif;background:linear-gradient(135deg,#fdfbfb,#ebedee);}
+
+.login-page{height:100vh;display:flex;justify-content:center;align-items:center;background:linear-gradient(135deg,#ff512f,#f09819);}
+.login-box{background:white;padding:30px;width:350px;border-radius:20px;text-align:center;box-shadow:0 15px 35px rgba(0,0,0,.2);border:2px solid #ff7f50;transition: all 0.3s ease;}
+.login-box h2{margin-bottom:20px;}
+.login-box input{width:100%;padding:12px;margin:10px 0;border-radius:25px;border:1px solid #ccc;transition: all 0.3s ease;}
+.login-box input:focus{outline:none;border:2px solid #ff5722;box-shadow:0 0 10px rgba(255,87,34,0.5);}
+.password-box{position:relative}
+.password-box span{position:absolute;right:15px;top:50%;transform:translateY(-50%);cursor:pointer;}
+.login-box button{width:100%;padding:12px;border:none;border-radius:25px;background:#ff5722;color:white;font-size:16px;cursor:pointer;transition: all 0.3s ease;}
+.login-box button:hover{transform:scale(1.05);opacity:0.9;}
+.error{color:red;font-size:14px}
+#app{display:none}
+
+
+header{background:linear-gradient(135deg,#ff512f,#f09819);color:white;padding:25px 15px;text-align:center;}
+.user{font-size:14px;margin:5px}
+.top-controls{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;}
+header input,select{margin-top:10px;padding:12px;border-radius:25px;border:none;outline:none;width:60%;max-width:350px;transition: all 0.3s ease;}
+header input:focus, header select:focus{box-shadow:0 0 10px rgba(255,87,34,0.5);}
+#favBtn{padding:10px 18px;border:none;border-radius:25px;background:white;color:#ff5722;font-weight:600;cursor:pointer;transition: all 0.3s ease;}
+#favBtn:hover{transform:scale(1.05);box-shadow:0 5px 15px rgba(0,0,0,0.2);}
+
+
+.recipes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;padding:30px;}
+.recipe-card{background:white;border-radius:20px;overflow:hidden;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.15);transition: transform 0.3s, box-shadow 0.3s;position:relative;}
+.recipe-card:hover{transform:translateY(-5px) scale(1.05);box-shadow:0 15px 35px rgba(0,0,0,.25);}
+.recipe-card img{width:100%;height:180px;object-fit:cover;}
+.recipe-card h3{text-align:center;padding:10px;background:rgba(255,87,34,0.1);border-radius:0 0 15px 15px;margin:0;}
+.time-badge{position:absolute;top:10px;left:10px;background:rgba(255,87,34,0.9);color:white;padding:3px 8px;border-radius:12px;font-size:12px;}
+
+
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);overflow:auto;z-index:999;animation: fadeIn 0.3s;}
+@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+.modal-content{background:white;margin:40px auto;padding:25px;width:90%;max-width:650px;border-radius:20px;max-height:90vh;overflow-y:auto;}
+.modal-content img{width:100%;border-radius:15px;}
+.modal-content iframe{border-radius:15px;margin-top:10px;width:100%;height:250px;}
+.close{float:right;font-size:26px;cursor:pointer;}
+.add-fav-btn{width:100%;margin-top:15px;padding:12px;border:none;border-radius:25px;background:#ff5722;color:white;font-size:16px;cursor:pointer;transition: all 0.3s ease;}
+.add-fav-btn:hover{background:#ff784e;transform:scale(1.03);}
+#rating span{font-size:24px;cursor:pointer;margin-right:5px;}
+.logout{position:absolute;top:15px;right:15px;background:white;color:#ff5722;border:none;padding:8px 15px;border-radius:20px;cursor:pointer;transition: all 0.3s ease;}
+.logout:hover{transform:scale(1.05);box-shadow:0 5px 15px rgba(0,0,0,0.2);}
+.empty{text-align:center;font-size:18px;padding:40px;background:rgba(255,255,255,0.7);border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,0.1);}
